@@ -1,0 +1,11 @@
+Junior Data Analyst
+
+We are seeking a junior data analyst to analyze business data and communicate meaningful insights.
+
+Required skills:
+- Python and SQL for data cleaning and reporting.
+- Pandas and NumPy for data analysis.
+- Excel, Power BI and data visualization for interactive dashboards.
+- Statistics and A/B testing to evaluate business performance.
+- Communication, problem-solving and teamwork.
+- Git for version control.

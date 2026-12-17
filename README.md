@@ -1,4 +1,4 @@
-# ResumeMatch AI v3.0 — Career Intelligence Workspace
+# ResumeMatch AI  — Career Intelligence Workspace
 Next.js frontend and FastAPI backend. Existing deterministic Python matching and public-source discovery modules are retained. No API key required. Scores are lexical similarity, not hiring probabilities. LinkedIn and other restricted sites may block access; upload a resume instead. No login bypass. Sample jobs are fictional.
 
 ## Windows setup (Node.js 20.9+ and Python 3.10+)
